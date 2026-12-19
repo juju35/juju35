@@ -8,6 +8,8 @@
 
 Explore open source Home Assistant projects featuring custom cards and integrations for dashboards, automation, monitoring, and everyday comfort.
 
+Questions, ideas or a dashboard to show? Everything happens in one place: the [**community discussions**](https://github.com/juju35/homeassistant-projects/discussions) — [Q&A](https://github.com/juju35/homeassistant-projects/discussions/categories/q-a) · [Ideas](https://github.com/juju35/homeassistant-projects/discussions/categories/ideas) · [Show and tell](https://github.com/juju35/homeassistant-projects/discussions/categories/show-and-tell). Bugs go to the issues of each project.
+
 If you enjoy these projects, please consider starring them on GitHub or buying me a coffee to help support development.
 
 <p align="center">
@@ -17,6 +19,10 @@ If you enjoy these projects, please consider starring them on GitHub or buying m
   &nbsp;
   <a href="https://juju35.github.io/homeassistant-projects/">
     <img src="https://raw.githubusercontent.com/juju35/juju35/main/explore-projects-button.svg" alt="Explore My Projects" height="50" style="border-radius: 12px;">
+  </a>
+  &nbsp;
+  <a href="https://github.com/juju35/homeassistant-projects/discussions">
+    <img src="https://raw.githubusercontent.com/juju35/juju35/main/join-community-button.svg" alt="Join the community" height="50" style="border-radius: 12px;">
   </a>
 </p>
 
