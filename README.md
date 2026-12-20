@@ -8,6 +8,16 @@
 
 Explore open source Home Assistant projects featuring custom cards and integrations for dashboards, automation, monitoring, and everyday comfort.
 
+<a href="https://github.com/juju35/ha-starter">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juju35/juju35/main/starter-banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/juju35/juju35/main/starter-banner-light.png">
+    <img alt="New: Starter — which ha-* projects fit your home? It scans your home, installs your pick and builds your dashboard" src="https://raw.githubusercontent.com/juju35/juju35/main/starter-banner-light.png" style="border-radius: 12px;">
+  </picture>
+</a>
+
+**New: [Starter](https://github.com/juju35/ha-starter)** looks at your devices, tells you which of these projects fit your home, installs them through the Marketplace and builds a starter dashboard from their cards.
+
 Questions, ideas or a dashboard to show? Everything happens in one place: the [**community discussions**](https://github.com/juju35/homeassistant-projects/discussions) — [Q&A](https://github.com/juju35/homeassistant-projects/discussions/categories/q-a) · [Ideas](https://github.com/juju35/homeassistant-projects/discussions/categories/ideas) · [Show and tell](https://github.com/juju35/homeassistant-projects/discussions/categories/show-and-tell). Bugs go to the issues of each project.
 
 If you enjoy these projects, please consider starring them on GitHub or buying me a coffee to help support development.
