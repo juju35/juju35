@@ -18,6 +18,8 @@ Explore open source Home Assistant projects featuring custom cards and integrati
 
 **New: [Starter](https://github.com/juju35/ha-starter)** looks at your devices, tells you which of these projects fit your home, installs them through the Marketplace and builds a starter dashboard from their cards.
 
+[![Open your Home Assistant instance and open a repository inside the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=juju35&repository=ha-starter&category=integration)
+
 Questions, ideas or a dashboard to show? Everything happens in one place: the [**community discussions**](https://github.com/juju35/homeassistant-projects/discussions) — [Q&A](https://github.com/juju35/homeassistant-projects/discussions/categories/q-a) · [Ideas](https://github.com/juju35/homeassistant-projects/discussions/categories/ideas) · [Show and tell](https://github.com/juju35/homeassistant-projects/discussions/categories/show-and-tell). Bugs go to the issues of each project.
 
 If you enjoy these projects, please consider starring them on GitHub or buying me a coffee to help support development.
